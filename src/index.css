@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Libre Baskerville", Georgia, Cambria, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-sage: #6b7a6b;
+  --color-sage-dark: #525e52;
+  --color-sand: #f2ede4;
+  --color-clay: #e2dfd5;
+  --color-earth-bg: #f7f5f0;
+  --color-earth-side: #faf9f6;
+  --color-earth-panel: #fcfaf7;
+  --color-earth-text: #423f3a;
+  --color-earth-heading: #2d2a26;
+}
+
+body {
+  background-color: var(--color-earth-bg);
+  color: var(--color-earth-text);
+}

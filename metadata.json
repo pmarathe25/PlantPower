@@ -1,0 +1,6 @@
+{
+  "name": "PlantPower Vegan Health & Fitness",
+  "description": "A premium, holistic vegan health and fitness platform containing a bioavailability cooking engine, balanced 7-day workout generator with training split validation, a hygiene timeline tool, and contextual notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
